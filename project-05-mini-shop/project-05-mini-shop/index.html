@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Early Loaf Bakery | Mini shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#">Early Loaf</a>
+    <a class="cart-link" href="#cart">Cart <span id="header-count" aria-live="polite">0</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Baked at dawn, in your cart by breakfast.</h1>
+      <p>Pick your loaves, pastries, and sweets. The cart adds it all up as you go.</p>
+    </section>
+
+    <div class="shop">
+      <section aria-labelledby="menu-title">
+        <h2 id="menu-title" class="sr-only">Menu</h2>
+        <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
+        <div id="products" class="products"></div>
+      </section>
+
+      <aside id="cart" class="cart" aria-labelledby="cart-title">
+        <div class="cart-head">
+          <h2 id="cart-title">Your cart</h2>
+          <p id="cart-count">0 items</p>
+        </div>
+        <p id="cart-empty" class="empty">Nothing here yet. Add a loaf or a pastry from the menu.</p>
+        <ul id="cart-items" class="lines"></ul>
+        <dl id="cart-totals" class="totals"></dl>
+        <p id="delivery-hint" class="hint"></p>
+        <button id="checkout-btn" class="btn wide" type="button" disabled>Checkout</button>
+      </aside>
+    </div>
+  </main>
+
+  <footer>Portfolio demo. No real orders or payments are taken.</footer>
+
+  <dialog id="checkout" aria-labelledby="checkout-title">
+    <div class="dialog-body">
+      <section id="review">
+        <h2 id="checkout-title">Checkout preview</h2>
+        <ul id="review-lines" class="review-lines"></ul>
+        <dl id="review-totals" class="totals"></dl>
+        <p class="note">Demo store: no payment is taken and nothing is shipped.</p>
+        <div class="actions">
+          <button id="back-btn" class="btn btn-outline" type="button">Back to cart</button>
+          <button id="place-btn" class="btn" type="button">Place order</button>
+        </div>
+      </section>
+      <section id="confirmed" hidden>
+        <h2 id="confirm-title">Order placed</h2>
+        <p id="confirm-message"></p>
+        <div class="actions"><button id="done-btn" class="btn" type="button">Keep shopping</button></div>
+      </section>
+    </div>
+  </dialog>
+
+  <script src="products.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
