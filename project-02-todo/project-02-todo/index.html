@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>My tasks</h1>
+    <div class="add-row">
+      <input id="task-input" type="text" placeholder="What needs doing?" aria-label="New task" maxlength="120">
+      <button id="add-btn" type="button">Add</button>
+    </div>
+    <ul id="task-list"></ul>
+    <p id="status" aria-live="polite"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
